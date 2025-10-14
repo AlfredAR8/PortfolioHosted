@@ -574,7 +574,7 @@ document.addEventListener('DOMContentLoaded', () => {
       "button1": {
         "text_es": "Ver Video",
         "text_en": "View Video",
-        "link": "./full/granja.mp4",
+        "link": "./full/Granja.mp4",
         "isVisible": true
       },
       "button2": {
@@ -1145,7 +1145,7 @@ document.addEventListener('DOMContentLoaded', () => {
         "button1": {
           "text_es": "Ver Video",
           "text_en": "View Video",
-          "link": "./full/granja.mp4",
+          "link": "./full/Granja.mp4",
           "isVisible": true
         },
         "button2": {
