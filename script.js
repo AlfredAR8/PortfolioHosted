@@ -563,7 +563,31 @@ document.addEventListener('DOMContentLoaded', () => {
         "warning": {
             "isVisible": false
         }
+    },
+    {
+      "id": 25,
+      "category": "videojuegos",
+      "imageSrc": "granja.png",
+      "title": "Granja – Juego conceptual de simulador de granja en Unreal Engine 5",
+      "description": "Juego conceptual de simulador de granja desarrollado en Unreal Engine 5 utilizando Blueprints y C++.",
+      "detailedDescription": "En este juego puedes plantar semillas, regar y cosechar tus cultivos, además de personalizar tu parcela, la cual se genera dinámicamente en tiempo de ejecución. El robot granjero utiliza una cola de acciones personalizada en C++ para gestionar sus tareas y maneja su inventario mediante IDs y tablas de datos, lo que permite agregar nuevas semillas y plantas de forma rápida y eficiente.",
+      "button1": {
+        "text_es": "Ver Video",
+        "text_en": "View Video",
+        "link": "./full/granja.mp4",
+        "isVisible": true
+      },
+      "button2": {
+        "text_es": "Ver el proyecto completo",
+        "text_en": "View Full Project",
+        "link": "https://drive.google.com/file/d/1jCYDy4iXp_HU3fIR4orbaVv1bY5NBLpa/view",
+        "isVisible": true
+      },
+      "warning": {
+        "isVisible": false
+      }
     }
+
     ]
   },
   "en": {
@@ -1110,7 +1134,31 @@ document.addEventListener('DOMContentLoaded', () => {
         "warning": {
           "isVisible": false
         }
+      },
+      {
+        "id": 25,
+        "category": "videojuegos",
+        "imageSrc": "granja.png",
+        "title": "Granja – Conceptual Farm Simulator built in Unreal Engine 5",
+        "description": "A conceptual farm simulator developed in Unreal Engine 5 using Blueprints and C++.",
+        "detailedDescription": "In this game, you can plant seeds, water and harvest your crops, and customize your parcel, which is generated dynamically at runtime. The farming robot uses a custom C++ action queue to manage its workflow and handles its inventory through IDs and data tables, allowing new seeds and plants to be added efficiently.",
+        "button1": {
+          "text_es": "Ver Video",
+          "text_en": "View Video",
+          "link": "./full/granja.mp4",
+          "isVisible": true
+        },
+        "button2": {
+          "text_es": "Ver el proyecto completo",
+          "text_en": "View Full Project",
+          "link": "https://drive.google.com/file/d/1jCYDy4iXp_HU3fIR4orbaVv1bY5NBLpa/view",
+          "isVisible": true
+        },
+        "warning": {
+          "isVisible": false
+        }
       }
+
     ]
   }
 }
