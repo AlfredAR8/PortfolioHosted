@@ -41,7 +41,7 @@ const translations = [...document.querySelectorAll('[data-i18n], [data-i18n-html
   if (node.dataset.i18nAria) return [node,'aria-label',node.dataset.i18nAria,node.getAttribute('aria-label')];
   return [node,'textContent',node.dataset.i18n,node.textContent];
 });
-let lang = 'es';
+let lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'es';
 let category = 'all';
 let query = '';
 const pick = (es,en) => lang === 'es' ? es : en;
@@ -229,6 +229,10 @@ function translate() {
 }
 byId('lang-toggle').addEventListener('click',() => {
   lang = pick('en','es');
+  const url = new URL(location.href);
+  if (lang === 'en') url.searchParams.set('lang', 'en');
+  else url.searchParams.delete('lang');
+  history.replaceState(history.state, '', url);
   translate();
 });
 byId('project-search').addEventListener('input',event => { query = event.target.value.trim(); renderGrid(); });
