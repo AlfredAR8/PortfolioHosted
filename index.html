@@ -1,80 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-translate="pageTitle">Alfredo Arriaga - Portfolio</title>
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>José Alfredo Arriaga | Software, Unreal Engine y XR</title>
+  <meta name="description" content="Portafolio de José Alfredo Arriaga Rosillo. Ingeniería de software, desarrollo con Unreal Engine, interfaces UI/UX y experiencias XR. Más de 8 años de experiencia general en desarrollo.">
+  <meta name="theme-color" content="#f3f6fa">
+  <meta property="og:title" content="José Alfredo Arriaga | Software, Unreal Engine y XR">
+  <meta property="og:description" content="Proyectos de software, interfaces y experiencias interactivas. Conoce SkyDome, Vizzely, Granja y más.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"José Alfredo Arriaga Rosillo","url":"https://www.alfredoar.com/","jobTitle":"Software Engineer","sameAs":["https://www.linkedin.com/in/jalfredar"],"knowsAbout":["Software development","Unreal Engine","UI/UX","Virtual reality"]}</script>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <div class="logo" data-translate="yourName">Alfredo Arriaga</div>
-            <nav>
-                <ul>
-                    <li><a href="#inicio" class="nav-link active" data-section="inicio-section" data-translate="nav.inicio">Inicio</a></li>
-                    <li><a href="#proyectos" class="nav-link" data-section="proyectos-section" data-translate="nav.proyectos">Proyectos</a></li>
-                    <li><a href="#contacto" class="nav-link" data-section="contacto-section" data-translate="nav.contacto">Contacto</a></li>
-                </ul>
-            </nav>
-            <button id="lang-toggle" aria-label="Cambiar idioma">EN</button>
-        </header>
-
-        <main>
-            <section id="inicio-section" class="content-section active">
-                <h2 data-translate="inicio.title">Bienvenido a Mi Portfolio</h2>
-                <h3 data-translate="inicio.titlev2">José Alfredo Arriaga Rosillo</h3>
-                <p data-translate="inicio.description">Soy un profesional con más de 7 años de experiencia en desarrollo de software, videojuegos, diseño y animación 3D, combinando habilidades técnicas y creatividad para crear soluciones innovadoras. Actualmente curso la Ingeniería en Software y Sistemas Computacionales, y participo activamente como instructor y ponente en temas relacionados con realidad virtual, inteligencia artificial y desarrollo de aplicaciones.</p>
-                <a href="cves.pdf" target="_blank" class="cv-button" data-translate="inicio.cvButton1">Ver Mi CV | Español</a>
-                <a href="cven.pdf" target="_blank" class="cv-button" data-translate="inicio.cvButton2">Ver Mi CV | Inglés</a>
-            </section>
-
-            <section id="proyectos-section" class="content-section">
-                <h2 style="margin-top: 10px;" class="section-title" data-translate="proyectos.title">Mis Proyectos</h2>
-                <div class="tabs">
-                    <button class="tab-button active" data-filter="all" data-translate="tabs.todos">Todos</button>
-                    <button class="tab-button" data-filter="software" data-translate="tabs.software">Desarrollo de Aplicaciones y Software</button>
-                    <button class="tab-button" data-filter="videojuegos" data-translate="tabs.videojuegos">Diseño y Desarrollo de Videojuegos, VR/AR y Experiencias Inmersivas</button>
-                    <button class="tab-button" data-filter="m3d" data-translate="tabs.m3d">Modelado 3D</button>
-                    <button class="tab-button" data-filter="a3d" data-translate="tabs.a3d">Animación 3D</button>
-                    <button class="tab-button" data-filter="ui" data-translate="tabs.ui">Diseño de Interfaces (UI/UX)</button>
-                    <button class="tab-button" data-filter="ilustracion" data-translate="tabs.ilustracion">Ilustración Digital y Diseño Gráfico</button>
-                </div>
-
-                <div class="project-grid">
-                    <!-- Proyectos se generarán con JS -->
-                </div>
-            </section>
-
-            <section id="contacto-section" class="content-section">
-                <h2 data-translate="contacto.title">Contacto</h2>
-                <p data-translate="contacto.description">Si desea colaborar, hacer alguna consulta o invitarme a dar una ponencia o taller, no dude en contactarme a traves de <a href="mailto:AlfredAR8@outlook.com">AlfredAR8@outlook.com</a>.</p>
-                <p data-translate="contacto.linkedin">También puedes encontrarme en <a href="https://www.linkedin.com/in/jalfredar" target="_blank">LinkedIn | JAlfredAR</a>.</p>
-            </section>
-        </main>
-    </div> <!-- Fin de .container -->
-
-<!-- Modal para Detalles del Proyecto -->
-<div id="project-modal" class="modal-overlay" style="display: none;">
-    <div class="modal-content">
-        <button class="modal-close-btn" aria-label="Cerrar">×</button>
-        <img id="modal-project-image" src="" alt="Imagen del Proyecto" class="modal-project-image-display">
-        <h3 id="modal-project-title"></h3>
-        <div id="modal-project-detailed-description" class="modal-description-scroll">
-            <!-- La descripción detallada se insertará aquí -->
-        </div>
-        <!-- ==== AQUÍ AGREGA EL ELEMENTO PARA EL WARNING ==== -->
-        <p id="modal-project-warning" class="modal-project-warning" style="display: none;"></p>
-        <!-- ================================================== -->
-        <div class="modal-buttons-container">
-            <a id="modal-project-button1" href="#" target="_blank" class="cv-button modal-project-action-button" style="display: none;"></a>
-            <a id="modal-project-button2" href="#" target="_blank" class="cv-button modal-project-action-button" style="display: none;"></a>
-        </div>
+  <a class="skip-link" href="#main" data-i18n="skip">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Alfredo Arriaga — Inicio"><img src="./images/ar-logo.png" alt="" width="54" height="54" loading="eager" style="display:block;object-fit:contain;flex:0 0 auto"><span>Alfredo Arriaga<small>Software · Unreal Engine · XR</small></span></a>
+      <nav aria-label="Navegación principal" data-i18n-aria="navigation">
+        <a href="#inicio" data-route="inicio" data-i18n="navHome">Inicio</a>
+        <a href="#proyectos" data-route="proyectos" data-i18n="navProjects">Proyectos</a>
+        <a href="#contacto" data-route="contacto" data-i18n="navContact">Contacto</a>
+      </nav>
+      <button id="lang-toggle" class="language-button" type="button" aria-label="Switch to English">EN <span aria-hidden="true">↗</span></button>
     </div>
-</div>
-
-    <script src="script.js"></script>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="inicio" class="page home-page">
+      <div class="hero wrap">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">José Alfredo Arriaga Rosillo · Ingeniero de Software</p>
+          <h1 data-i18n-html="heroTitle">Software, interfaces<br>y experiencias <span>interactivas.</span></h1>
+          <p class="hero-description" data-i18n="heroDescription">Más de 8 años de experiencia general en desarrollo de software. Creo aplicaciones, videojuegos y experiencias XR con atención al diseño, la interacción y la implementación.</p>
+          <div class="hero-actions"><a class="button primary" href="#proyectos"><span data-i18n="explore">Explorar proyectos</span><span aria-hidden="true">↗</span></a><a class="button secondary" href="cves.pdf" target="_blank" rel="noopener" data-i18n="currentCV" id="hero-cv">Descargar CV</a></div>
+          <p class="availability"><span class="availability-dot" aria-hidden="true"></span><span data-i18n="availability">Disponible · Remoto y Presencial · Tiempo completo</span></p>
+        </div>
+        <aside class="profile-panel" aria-label="Perfil" data-i18n-aria="profile">
+          <img class="portrait" src="images/portrait.png" alt="José Alfredo Arriaga Rosillo" width="168" height="168">
+          <p class="profile-location">León, Guanajuato, México</p>
+          <div class="profile-fact"><span class="fact-mark" aria-hidden="true">AR</span><div><strong data-i18n="arxbiteFounder">Fundador y CEO de ARXBITE</strong><span data-i18n="arxbiteFocus">Desarrollo de software</span></div></div>
+          <div class="profile-fact"><span class="fact-mark" aria-hidden="true">AWS</span><div><strong>AWS Cloud Practitioner</strong><span>Amazon Web Services · 08/2025</span></div></div>
+          <div class="profile-fact"><span class="fact-mark" aria-hidden="true">UE</span><div><strong>Unreal Authorized Instructor</strong><span>Epic Games · 07/2025</span></div></div>
+          <div class="profile-fact"><span class="fact-mark" aria-hidden="true">DB</span><div><strong>MongoDB Certified Associate Developer</strong><span>MongoDB Inc. · 04/2024</span></div></div>
+        </aside>
+      </div>
+      <div class="expertise-strip wrap" aria-label="Tecnologías principales"><span>Unreal Engine 4 / 5</span><span>C++</span><span>Blueprints</span><span>UMG</span><span>UI/UX</span><span data-i18n="crossPlatform">Desarrollo multiplataforma</span><span>SwiftUI</span><span>Node.js</span></div>
+      <section class="featured-section wrap" aria-labelledby="featured-title">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="selected">Una selección de mi trabajo</p><h2 id="featured-title" data-i18n="featured">Proyectos destacados</h2></div><a href="#proyectos" class="text-link"><span data-i18n="allProjects">Todos los proyectos</span><span aria-hidden="true">↗</span></a></div>
+        <div class="featured-grid" id="featured-grid"><a class="project-card" href="https://www.meta.com/experiences/7103415146361501/"><div class="project-cover"><img src="images/skydome.png" alt="SkyDome"></div><div class="project-card-content"><h3>SkyDome</h3><p class="card-description">Aplicación inmersiva para Meta Quest, desarrollada en Unreal Engine y disponible en la Meta Quest Store, que transforma el techo de cualquier habitación en un cielo dinámico.</p></div></a>
+<a class="project-card" href="./full/Granja.mp4"><div class="project-cover"><img src="images/granja.png" alt="Granja – Juego conceptual de simulador de granja en Unreal Engine 5"></div><div class="project-card-content"><h3>Granja – Juego conceptual de simulador de granja en Unreal Engine 5</h3><p class="card-description">(Enfocado en el funcionamiento)</p><p class="card-description">Juego conceptual de simulador de granja desarrollado en Unreal Engine 5 utilizando Blueprints y C++.</p></div></a>
+<a class="project-card" href="./full/felino.mp4"><div class="project-cover"><img src="images/felino.png" alt="Juego del Felino – Experiencia Inmersiva con Proyección 3D Física y Virtual"></div><div class="project-card-content"><h3>Juego del Felino – Experiencia Inmersiva con Proyección 3D Física y Virtual</h3><p class="card-description">Juego innovador que combina un espacio físico real con proyecciones tridimensionales digitales usando dos proyectores, creando una experiencia inmersiva donde lo tangible y lo virtual interactúan en tiempo real.</p></div></a>
+<a class="project-card" href="https://play.google.com/store/apps/details?id=com.arxbite.vizzely"><div class="project-cover"><img src="images/vizzely-top.jpg" alt="Vizzely"></div><div class="project-card-content"><h3>Vizzely</h3><p class="card-description">Plataforma social de preguntas y respuestas con aplicación móvil e interacción en tiempo real.</p></div></a></div>
+      </section>
+      <section class="about-section wrap" aria-labelledby="about-title">
+        <div class="about-copy"><p class="eyebrow" data-i18n="background">Trayectoria y formación</p><h2 id="about-title" data-i18n="aboutTitle">Desde el diseño hasta la implementación</h2><p data-i18n="aboutDescription">Soy ingeniero en Software y Sistemas Computacionales. Trabajo en aplicaciones, videojuegos y realidad virtual, combinando programación y diseño UI/UX. También comparto lo que aprendo como instructor y ponente.</p><p data-i18n="aboutUnreal">Tengo experiencia con Unreal Engine 4 y 5, C++, UMG y Blueprints. En mis proyectos participo desde el diseño de las interfaces hasta el desarrollo y la publicación.</p><div class="education-list"><article><span class="education-date">08/2022 – 06/2026</span><h3 data-i18n="bachelor">Ingeniería en Software y Sistemas Computacionales</h3><p data-i18n="bachelorMeta">Universidad La Salle Bajío · Ingeniería concluida</p></article><article><span class="education-date" data-i18n="masterDate">11/2026 – Actualidad</span><h3 data-i18n="master">Maestría en Diseño y Desarrollo de Videojuegos</h3><p>UNIR México · <span data-i18n="online">Modalidad virtual</span></p></article></div></div>
+        <div class="credentials"><h3 data-i18n="credentials">Certificaciones</h3><ul><li><span class="credential-issuer">EPIC GAMES</span><strong>Unreal Authorized Instructor</strong><small>07/2025</small></li><li><span class="credential-issuer">AMAZON WEB SERVICES</span><strong>AWS Cloud Practitioner</strong><small>08/2025</small></li><li><span class="credential-issuer">MONGODB</span><strong>Certified Associate Developer</strong><small>04/2024</small></li><li><span class="credential-issuer">POSTMAN</span><strong>API Fundamentals Student Expert</strong><small>05/2024</small></li><li><span class="credential-issuer">POSTMAN</span><strong>Student Leader</strong><small>09/2024</small></li></ul></div>
+      </section>
+      <section class="home-contact wrap"><div><h2 data-i18n="contactTitle">Contáctame</h2><p data-i18n="contactIntro">Estoy abierto a escuchar propuestas. También imparto charlas y talleres.</p></div><a class="button primary" href="mailto:AlfredAR8@outlook.com"><span data-i18n="write">Escríbeme</span><span aria-hidden="true">↗</span></a></section>
+    </section>
+    <section id="proyectos" class="page wrap projects-page" aria-labelledby="projects-title"><div class="page-heading"><p class="eyebrow" data-i18n="projectsEyebrow">Desarrollo, diseño y exploración</p><h1 id="projects-title" data-i18n="navProjects">Proyectos</h1><p data-i18n="projectsIntro">Productos lanzados, experiencias interactivas y proyectos de diseño. Explora cada uno para conocer mi participación y ver el trabajo.</p></div><div class="project-toolbar"><div id="filters" class="filters" aria-label="Filtrar proyectos" data-i18n-aria="filterLabel"></div><label class="search"><span aria-hidden="true">⌕</span><input id="project-search" type="search" placeholder="Buscar proyecto o tecnología" aria-label="Buscar proyecto o tecnología" autocomplete="off"></label></div><p id="project-count" class="project-count" role="status" aria-live="polite"></p><div id="project-grid" class="project-grid"><a class="project-card" href="https://www.meta.com/experiences/7103415146361501/"><div class="project-cover"><img src="images/skydome.png" alt="SkyDome"></div><div class="project-card-content"><h3>SkyDome</h3><p class="card-description">Aplicación inmersiva para Meta Quest, desarrollada en Unreal Engine y disponible en la Meta Quest Store, que transforma el techo de cualquier habitación en un cielo dinámico.</p></div></a>
+<a class="project-card" href="./full/Granja.mp4"><div class="project-cover"><img src="images/granja.png" alt="Granja – Juego conceptual de simulador de granja en Unreal Engine 5"></div><div class="project-card-content"><h3>Granja – Juego conceptual de simulador de granja en Unreal Engine 5</h3><p class="card-description">(Enfocado en el funcionamiento)</p><p class="card-description">Juego conceptual de simulador de granja desarrollado en Unreal Engine 5 utilizando Blueprints y C++.</p></div></a>
+<a class="project-card" href="./full/felino.mp4"><div class="project-cover"><img src="images/felino.png" alt="Juego del Felino – Experiencia Inmersiva con Proyección 3D Física y Virtual"></div><div class="project-card-content"><h3>Juego del Felino – Experiencia Inmersiva con Proyección 3D Física y Virtual</h3><p class="card-description">Juego innovador que combina un espacio físico real con proyecciones tridimensionales digitales usando dos proyectores, creando una experiencia inmersiva donde lo tangible y lo virtual interactúan en tiempo real.</p></div></a>
+<a class="project-card" href="https://play.google.com/store/apps/details?id=com.arxbite.vizzely"><div class="project-cover"><img src="images/vizzely-top.jpg" alt="Vizzely"></div><div class="project-card-content"><h3>Vizzely</h3><p class="card-description">Plataforma social de preguntas y respuestas con aplicación móvil e interacción en tiempo real.</p></div></a>
+<a class="project-card" href="https://apps.apple.com/mx/app/echo-insight/id6657958000"><div class="project-cover"><img src="images/echoinsight.png" alt="Echo Insight"></div><div class="project-card-content"><h3>Echo Insight</h3><p class="card-description">Aplicación para iOS, iPadOS, macOS y visionOS que utiliza IA para analizar playlists y generar recomendaciones musicales personalizadas.</p></div></a>
+<a class="project-card" href="./full/cpgame.mp4"><div class="project-cover"><img src="images/cpgame.png" alt="Club Penguin en Unreal Engine 5"></div><div class="project-card-content"><h3>Club Penguin en Unreal Engine 5</h3><p class="card-description">Desarrollo de un prototipo conceptual de Club Penguin utilizando Unreal Engine 5, explorando la recreación y modernización visual del juego clásico.</p></div></a>
+<a class="project-card" href="./full/view.mp4"><div class="project-cover"><img src="images/viewworlds.png" alt="Videojuego Educativo VR/Escritorio: “View Worlds”"></div><div class="project-card-content"><h3>Videojuego Educativo VR/Escritorio: “View Worlds”</h3><p class="card-description">Diseño y desarrollo individual de una aplicación educativa multiplataforma (VR y escritorio) que combina exploración interactiva y gamificación.</p></div></a>
+<a class="project-card" href="https://apps.microsoft.com/store/detail/meeting-checker/9PBRFC6L0S8X"><div class="project-cover"><img src="images/meetingchecker.png" alt="Meeting Checker"></div><div class="project-card-content"><h3>Meeting Checker</h3><p class="card-description">Aplicación de escritorio (Windows) publicada en Microsoft Store para notificar el inicio de reuniones en Google Meet mediante alertas en Discord.</p></div></a>
+<a class="project-card" href="https://github.com/AlfredAR8/PortfolioHosted/tree/main/Bots"><div class="project-cover"><img src="images/bot.png" alt="Bots de Gestión Automatizada para Redes Sociales (Fortnite)"></div><div class="project-card-content"><h3>Bots de Gestión Automatizada para Redes Sociales (Fortnite)</h3><p class="card-description">Desarrollo de bots en Node.js para automatizar la publicación de contenido visual y actualizaciones de Fortnite en Twitter, utilizando APIs públicas.</p></div></a>
+<a class="project-card" href="./full/warrior.png"><div class="project-cover"><img src="images/warrior.png" alt="Concepto de Skin Reactiva: Guerrero Azteca"></div><div class="project-card-content"><h3>Concepto de Skin Reactiva: Guerrero Azteca</h3><p class="card-description">Diseño conceptual de una skin reactiva para personaje de videojuego, que modifica su apariencia y accesorios en tiempo real según acciones o estados del juego.</p></div></a>
+<a class="project-card" href="./full/strange.png"><div class="project-cover"><img src="images/strange.png" alt="Ilustración: Doctor Strange en el Multiverso de la Locura"></div><div class="project-card-content"><h3>Ilustración: Doctor Strange en el Multiverso de la Locura</h3><p class="card-description">Ilustración digital inspirada en la película, capturando la esencia mágica y visual del universo Marvel con personajes y elementos clave.</p></div></a>
+<a class="project-card" href="./full/slurp.jpg"><div class="project-cover"><img src="images/slurp.png" alt="Concepto de Skin Reactiva: Monstruo de Slurp"></div><div class="project-card-content"><h3>Concepto de Skin Reactiva: Monstruo de Slurp</h3><p class="card-description">Diseño conceptual de una skin reactiva para videojuego que evoluciona visualmente con efectos dinámicos en accesorios, cuerpo y movimientos según eventos del juego.</p></div></a>
+<a class="project-card" href="./full/pumpkin.jpg"><div class="project-cover"><img src="images/pumpkin.png" alt="Ilustración para NFT: Calabaza Tecnológica"></div><div class="project-card-content"><h3>Ilustración para NFT: Calabaza Tecnológica</h3><p class="card-description">Diseño de una ilustración digital original para un NFT, presentando una calabaza con un estilo tecnológico y detalles llamativos, orientada al arte coleccionable.</p></div></a>
+<a class="project-card" href="./full/clothing.png"><div class="project-cover"><img src="images/clothes.png" alt="Diseño UI para App de Ropa con Avatar 3D"></div><div class="project-card-content"><h3>Diseño UI para App de Ropa con Avatar 3D</h3><p class="card-description">Diseño de la interfaz de usuario (UI) para una aplicación móvil de e-commerce de moda, permitiendo visualizar y personalizar prendas en un avatar 3D.</p></div></a>
+<a class="project-card" href="./full/cplogin.pdf"><div class="project-cover"><img src="images/icp.png" alt="Diseño UI: Pantalla de Inicio para Videojuego"></div><div class="project-card-content"><h3>Diseño UI: Pantalla de Inicio para Videojuego</h3><p class="card-description">Diseño de la interfaz de inicio para una aplicación de juego, con opciones claras de inicio/registro y selección de personajes, mejorando la experiencia de usuario.</p></div></a>
+<a class="project-card" href="./full/fortbot.pdf"><div class="project-cover"><img src="images/fortbot.png" alt="Diseño Gráfico para Bot de Noticias de Videojuegos (Fortnite)"></div><div class="project-card-content"><h3>Diseño Gráfico para Bot de Noticias de Videojuegos (Fortnite)</h3><p class="card-description">Creación de plantillas gráficas para un bot que genera automáticamente imágenes con noticias y actualizaciones del videojuego Fortnite, optimizadas para redes sociales.</p></div></a>
+<a class="project-card" href="./full/encanto.mp4"><div class="project-cover"><img src="images/encanto.png" alt="Animación 3D en Blender: We Don’t Talk About Bruno (Encanto)"></div><div class="project-card-content"><h3>Animación 3D en Blender: We Don’t Talk About Bruno (Encanto)</h3><p class="card-description">Recreación de una escena de &#39;Encanto&#39; mediante animación 3D en Blender, enfocada en modelado de personajes y sincronización de movimientos con la música.</p></div></a>
+<a class="project-card" href="./full/pizza.pdf"><div class="project-cover"><img src="images/pizza.png" alt="Modelado 3D: Exterior Clásico de Club Penguin"></div><div class="project-card-content"><h3>Modelado 3D: Exterior Clásico de Club Penguin</h3><p class="card-description">Recreación mediante modelado 3D detallado del exterior de un edificio icónico de la versión clásica del juego Club Penguin, replicando su estilo característico.</p></div></a>
+<a class="project-card" href="./full/pizzain.png"><div class="project-cover"><img src="images/intpizza.png" alt="Modelado 3D: Interior de Pizzería de Club Penguin"></div><div class="project-card-content"><h3>Modelado 3D: Interior de Pizzería de Club Penguin</h3><p class="card-description">Creación de un modelado 3D detallado del interior de la pizzería icónica de la versión clásica del juego Club Penguin, incluyendo mobiliario, decoración y elementos característicos para un ambiente realista.</p></div></a>
+<a class="project-card" href="./full/deadlock.jpg"><div class="project-cover"><img src="images/deadlock.png" alt="Render de Skin Conceptual para Fortnite: Texturizado y Partículas"></div><div class="project-card-content"><h3>Render de Skin Conceptual para Fortnite: Texturizado y Partículas</h3><p class="card-description">Proceso completo de texturizado, aplicación de efectos de partículas y renderizado para un concepto de skin de Fortnite con estilo “obscuro”.</p></div></a>
+<a class="project-card" href="./full/surf.mp4"><div class="project-cover"><img src="images/surf.png" alt="Animación Conceptual de Skin para Fortnite"></div><div class="project-card-content"><h3>Animación Conceptual de Skin para Fortnite</h3><p class="card-description">Creación de una animación conceptual básica para una skin de Fortnite, mostrando movimientos y poses clave para visualizar la dinámica del personaje.</p></div></a>
+<a class="project-card" href="./full/jonesy.mp4"><div class="project-cover"><img src="images/jonesy.png" alt="Modelado y Edición 3D: Concepto de Skin para Fortnite"></div><div class="project-card-content"><h3>Modelado y Edición 3D: Concepto de Skin para Fortnite</h3><p class="card-description">Desarrollo de modelado y edición 3D para un concepto de skin de Fortnite, centrado en la pose, detalles y ambientación del personaje.</p></div></a>
+<a class="project-card" href="./full/reprogrammer.pdf"><div class="project-cover"><img src="images/reprogrammer.png" alt="Diseño Conceptual de Skin: The Reprogrammer (Fortnite)"></div><div class="project-card-content"><h3>Diseño Conceptual de Skin: The Reprogrammer (Fortnite)</h3><p class="card-description">Creación de un diseño conceptual completo para la skin &quot;The Reprogrammer&quot; de Fortnite, integrando elementos visuales tecnológicos y efectos holográficos.</p></div></a>
+<a class="project-card" href="./full/school.pdf"><div class="project-cover"><img src="images/school.png" alt="Diseño de interfaz para calendario escolar interactivo"></div><div class="project-card-content"><h3>Diseño de interfaz para calendario escolar interactivo</h3><p class="card-description">Diseñé la interfaz de usuario para un calendario escolar que organiza clases, horarios y detalles importantes con una presentación clara y accesible.</p></div></a>
+<a class="project-card" href="./full/secure.pdf"><div class="project-cover"><img src="images/secure.png" alt="Diseño de interfaz para aplicación de transferencia segura de archivos"></div><div class="project-card-content"><h3>Diseño de interfaz para aplicación de transferencia segura de archivos</h3><p class="card-description">Diseñé la interfaz de usuario para una app que permite compartir fotos y archivos con cifrado, asegurando la privacidad y facilidad de uso.</p></div></a></div></section>
+    <section id="detalle" class="page wrap detail-page" hidden></section>
+    <section id="contacto" class="page wrap contact-page" hidden aria-labelledby="contact-title"><p class="eyebrow" data-i18n="contactEyebrow">Contacto</p><h1 id="contact-title" data-i18n="contactTitle">Contáctame</h1><p class="contact-lead" data-i18n="contactLead">Estoy abierto a escuchar propuestas. También imparto charlas y talleres.</p><p class="availability"><span class="availability-dot" aria-hidden="true"></span><span data-i18n="availability">Disponible · Remoto y Presencial · Tiempo completo</span></p><div class="contact-grid"><a class="contact-card" href="mailto:AlfredAR8@outlook.com"><span data-i18n="email">Correo electrónico</span><strong>AlfredAR8@outlook.com</strong><span aria-hidden="true">↗</span></a><a class="contact-card" href="https://www.linkedin.com/in/jalfredar" target="_blank" rel="noopener"><span>LinkedIn</span><strong>JAlfredAR</strong><span aria-hidden="true">↗</span></a></div><div class="cv-downloads"><h2 data-i18n="resume">Currículum</h2><a class="button primary" href="cves.pdf" target="_blank" rel="noopener">CV · Español <span aria-hidden="true">↓</span></a><a class="button secondary" href="cven.pdf" target="_blank" rel="noopener">CV · English <span aria-hidden="true">↓</span></a></div><p class="location-note">León, Guanajuato, México · <span data-i18n="languages">Español nativo · Inglés B2+ / C1</span></p></section>
+    <p id="load-error" class="wrap error-message" hidden role="alert"></p>
+  </main>
+  <footer class="site-footer wrap"><span>© 2026 José Alfredo Arriaga Rosillo</span><a href="mailto:AlfredAR8@outlook.com">AlfredAR8@outlook.com</a><span>Software · Unreal Engine · XR</span></footer>
+  <noscript><p class="wrap">Activa JavaScript para explorar los proyectos. / Enable JavaScript to browse projects. <a href="cves.pdf">CV Español</a> · <a href="cven.pdf">CV English</a></p></noscript>
+  <script src="projects.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
