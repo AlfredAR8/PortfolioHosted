@@ -1,5 +1,15 @@
 'use strict';
 const projects = window.PORTFOLIO_PROJECTS;
+const descriptionMeta = document.querySelector('meta[name="description"]');
+const openGraphTitle = document.querySelector('meta[property="og:title"]');
+const openGraphDescription = document.querySelector('meta[property="og:description"]');
+const pageMetadata = {
+  es: {title: document.title, description: descriptionMeta.content},
+  en: {
+    title: "José Alfredo Arriaga | Software Engineer",
+    description: "José Alfredo Arriaga Rosillo’s portfolio. Full-stack development, cross-platform apps, and video games. Featured projects: Vizzely, Echo Insight, and SkyDome."
+  }
+};
 const byId = id => document.getElementById(id);
 const make = (tag, className, text) => {
   const element = document.createElement(tag);
@@ -9,15 +19,16 @@ const make = (tag, className, text) => {
 };
 const english = {
   skip:'Skip to content',navHome:'Home',navProjects:'Projects',navContact:'Contact',
-  heroEyebrow:'José Alfredo Arriaga Rosillo · Software Engineer',
-  heroTitle:'Software, interfaces<br>and <span>interactive experiences.</span>',
-  heroDescription:'Over 8 years of general software development experience. I build applications, games and XR experiences, from design to implementation.',
+  brandRole:'Software Engineering',heroTitle:'Software Engineer',
+  heroDescription:'Full-Stack Development · Cross-Platform Development · Game Development',
   explore:'Explore projects',currentCV:'Download resume',availability:'Available · Remote and On-site · Full-time',
-  arxbiteFounder:'Founder and CEO of ARXBITE',arxbiteFocus:'Software development',
+  arxbiteRole:'Software and Product Development | ARXBITE',
   selected:'A selection of my work',featured:'Featured projects',allProjects:'All projects',
   background:'Background and education',aboutTitle:'From design to implementation.',
-  aboutDescription:'I am a Software and Computer Systems Engineer. I work on applications, games and virtual reality, combining programming and UI/UX design. I also teach workshops and give talks.',
-  aboutUnreal:'I have experience with Unreal Engine 4 and 5, C++, UMG and Blueprints. My work spans interface design, development and publication.',
+  aboutDescription:'I build full-stack and cross-platform apps with Flutter, SwiftUI, Node.js, and MongoDB. I also develop games and virtual reality experiences, from interface design to release.',
+  aboutUnreal:'I am an Unreal Authorized Instructor and have taught workshops on interactive experiences and responsible integration of AI tools into projects.',
+  micaiDate:'Oct 2024 · INAOE, Cholula, Puebla',micaiRole:'Instructor · MICAI 2024',
+  micaiDescription:"I taught a hands-on tutorial on integrating ChatGPT into applications with prompts and using JSON responses to automate data-processing tasks.",
   bachelor:'Software and Computer Systems Engineering',bachelorMeta:'Universidad La Salle Bajío · Degree completed',
   masterDate:'11/2026 – Present',master:'Master’s in Video Game Design and Development',online:'Online',
   credentials:'Certifications',contactTitle:'Contact me',
@@ -26,7 +37,7 @@ const english = {
   projectsIntro:'Released products, interactive experiences and design projects. Explore my contributions and see the work.',
   contactEyebrow:'Contact',contactLead:'I’m open to hearing proposals. I also give talks and lead workshops.',
   email:'Email',resume:'Resume',languages:'Native Spanish · English B2+ / C1',
-  crossPlatform:'Cross-platform development',
+  technologyLabel:'Core technologies',
   navigation:'Main navigation',profile:'Profile',filterLabel:'Filter projects'
 };
 const labels = {
@@ -46,8 +57,8 @@ let category = 'all';
 let query = '';
 const pick = (es,en) => lang === 'es' ? es : en;
 const label = key => labels[key] ? pick(...labels[key]) : '';
-const featured = [2,25,23,26];
-const order = [...featured,3,19,20,1,4];
+const featured = [26, 3, 2, 25];
+const order = [...featured, 23, 19, 20, 1, 4];
 const priority = id => order.includes(id) ? order.indexOf(id) : order.length + id;
 const normalize = text => text.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase();
 const thumbnail = project => project.id === 26 ? 'images/vizzely-top.jpg' : 'images/' + project.imageSrc;
@@ -203,13 +214,17 @@ function route(focus = false) {
     if (a.dataset.route === (isDetail ? 'proyectos' : target)) a.setAttribute('aria-current','page');
     else a.removeAttribute('aria-current');
   });
-  document.title = pick('José Alfredo Arriaga | Software, Unreal Engine y XR','José Alfredo Arriaga | Software, Unreal Engine & XR');
+  document.title = pageMetadata[lang].title;
   if (isDetail) detail(projects[lang].find(project => project.slug === hash.slice(9)));
   document.querySelectorAll('video').forEach(video => { if (video.closest('[hidden]')) video.pause(); });
   if (focus) { window.scrollTo(0,0); byId('main').focus({preventScroll:true}); }
 }
 function translate() {
   document.documentElement.lang = lang;
+  const metadata = pageMetadata[lang];
+  descriptionMeta.content = metadata.description;
+  openGraphTitle.content = metadata.title;
+  openGraphDescription.content = metadata.description;
   for (const [node,property,key,spanish] of translations) {
     const value = pick(spanish,english[key] || spanish);
     if (property === 'aria-label') node.setAttribute(property,value);
