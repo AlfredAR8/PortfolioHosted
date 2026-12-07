@@ -36,7 +36,7 @@
       "category": "videojuegos",
       "imageSrc": "skydome.png",
       "title": "SkyDome",
-      "description": "Aplicación inmersiva para Meta Quest, desarrollada en Unreal Engine y disponible en la Meta Quest Store, que transforma el techo de cualquier habitación en un cielo dinámico.",
+      "description": "Desarrollé y publiqué para Meta Quest una app de realidad mixta que transforma el techo en un cielo personalizable.",
       "detailedDescription": "SkyDome es una aplicación de realidad mixta para Meta Quest que redefine el ambiente de cualquier espacio interior. Mediante el escaneo del entorno, identifica el techo de la habitación y lo reemplaza con cielos dinámicos y personalizables, desde noches estrelladas hasta un cielo soleado o imágenes 360° subidas por el usuario. El objetivo de SkyDome es enriquecer la percepción del entorno físico, ofreciendo una ventana a cielos abiertos desde la comodidad de una habitación, oficina o estudio, mejorando así la atmósfera del lugar a través de la realidad mixta.",
       "button1": {
         "text_es": "Ver en la Tienda",
@@ -72,7 +72,7 @@
       "category": "software",
       "imageSrc": "echoinsight.png",
       "title": "Echo Insight",
-      "description": "Aplicación para iOS, iPadOS, macOS y visionOS que utiliza IA para analizar playlists y generar recomendaciones musicales personalizadas.",
+      "description": "Diseñé y publiqué una app multiplataforma en SwiftUI que analiza listas de reproducción y recomienda música con IA.",
       "detailedDescription": "Echo Insight es una aplicación de descubrimiento musical impulsada por inteligencia artificial. Su función principal es analizar el contenido de las playlists favoritas del usuario para ofrecer recomendaciones precisas de canciones y artistas afines a sus gustos. Simplemente compartiendo una playlist, la app procesa la información y genera sugerencias, buscando renovar y enriquecer la experiencia de descubrimiento musical del usuario.",
       "button1": {
         "text_es": "Ver en la Tienda",
@@ -704,7 +704,8 @@
       "status": "beta",
       "categories": [
         "software"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": 25,
@@ -712,7 +713,7 @@
       "imageSrc": "granja.png",
       "title": "Granja – Juego conceptual de simulador de granja en Unreal Engine 5",
       "subtitle": "(Enfocado en el funcionamiento)",
-      "description": "Juego conceptual de simulador de granja desarrollado en Unreal Engine 5 utilizando Blueprints y C++.",
+      "description": "Creé un prototipo de simulación en Unreal Engine 5 con una cola de acciones en C++, inventario y generación dinámica de parcelas.",
       "detailedDescription": "En este juego puedes plantar semillas, regar y cosechar tus cultivos, además de personalizar tu parcela, la cual se genera dinámicamente en tiempo de ejecución. El robot granjero utiliza una cola de acciones personalizada en C++ para gestionar sus tareas y maneja su inventario mediante IDs y tablas de datos, lo que permite agregar nuevas semillas y plantas de forma rápida y eficiente.",
       "button1": {
         "text_es": "Ver Video",
@@ -734,14 +735,15 @@
         "Unreal Engine 5",
         "C++",
         "Blueprints",
-        "Data Tables"
+        "Data Tables",
+        "UMG"
       ],
       "status": "prototype",
       "categories": [
         "videojuegos"
       ],
       "role": "Desarrollo de un prototipo de simulación de granja con Unreal Engine 5, Blueprints y C++.",
-      "technical": "Cola de acciones personalizada en C++ para el robot granjero. Inventario mediante IDs y tablas de datos, y generación dinámica de parcelas.",
+      "technical": "Cola de acciones personalizada en C++ para el robot granjero. Inventario mediante IDs y tablas de datos, y generación dinámica de parcelas. La interfaz implementada con UMG, Blueprints y C++ muestra la cantidad de agua, los elementos del inventario y los controles para arar, regar, sembrar y cosechar.",
       "outcome": "Prototipo conceptual con siembra, riego, cosecha y personalización de la parcela."
     },
     {
@@ -764,7 +766,10 @@
         "WebSockets"
       ],
       "button1": {
-        "isVisible": false
+        "isVisible": true,
+        "text_es": "Ver en Google Play",
+        "text_en": "View on Google Play",
+        "link": "https://play.google.com/store/apps/details?id=com.arxbite.vizzely"
       },
       "button2": {
         "isVisible": false
@@ -772,7 +777,7 @@
       "warning": {
         "isVisible": false
       },
-      "description": "Plataforma social de preguntas y respuestas con aplicación móvil e interacción en tiempo real.",
+      "description": "Desarrollé una plataforma de preguntas y respuestas con Flutter, Node.js, MongoDB y WebSockets para la interacción en tiempo real.",
       "detailedDescription": "Plataforma social de preguntas y respuestas. Desarrollo integral de la interfaz, aplicación móvil, servicios backend, APIs y funciones de interacción en tiempo real. Tecnologías: Flutter, Dart, Node.js, Express, MongoDB y WebSockets.",
       "role": "Desarrollo integral de la interfaz, aplicación móvil, backend, APIs y funciones en tiempo real.",
       "technical": "Flutter y Dart para la aplicación. Node.js, Express, MongoDB y WebSockets para servicios e interacción en tiempo real.",
@@ -816,7 +821,7 @@
       "category": "videojuegos",
       "imageSrc": "skydome.png",
       "title": "SkyDome",
-      "description": "Immersive application for Meta Quest, developed in Unreal Engine and available on the Meta Quest Store, that transforms the ceiling of any room into a dynamic sky.",
+      "description": "I built and released a mixed-reality app for Meta Quest that turns a room’s ceiling into a customizable sky.",
       "detailedDescription": "SkyDome is a mixed reality application for Meta Quest that redefines the ambiance of any indoor space. By scanning the environment, it identifies the room's ceiling and replaces it with dynamic and customizable skies, from starry nights to a sunny sky or user-uploaded 360° images. SkyDome's goal is to enrich the perception of the physical environment, offering a window to open skies from the comfort of a room, office, or studio, thereby enhancing the place's atmosphere through mixed reality.",
       "button1": {
         "text_es": "Ver en la Tienda",
@@ -852,7 +857,7 @@
       "category": "software",
       "imageSrc": "echoinsight.png",
       "title": "Echo Insight",
-      "description": "Application for iOS, iPadOS, macOS, and visionOS that uses AI to analyze playlists and generate personalized music recommendations.",
+      "description": "I designed and released a cross-platform SwiftUI app that analyzes playlists and recommends music with AI.",
       "detailedDescription": "Echo Insight is an AI-powered music discovery application. Its main function is to analyze the content of the user's favorite playlists to offer precise recommendations of songs and artists similar to their tastes. Simply by sharing a playlist, the app processes the information and generates suggestions, aiming to renew and enrich the user's music discovery experience.",
       "button1": {
         "text_es": "Ver en la Tienda",
@@ -1484,7 +1489,8 @@
       "status": "beta",
       "categories": [
         "software"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": 25,
@@ -1492,7 +1498,7 @@
       "imageSrc": "granja.png",
       "title": "Granja – Conceptual Farm Simulator built in Unreal Engine 5",
       "subtitle": "(Focused on functionality, not UI/UX)",
-      "description": "A conceptual farm simulator developed in Unreal Engine 5 using Blueprints and C++.",
+      "description": "I built an Unreal Engine 5 simulation prototype with a C++ action queue, an inventory system, and dynamically generated farm plots.",
       "detailedDescription": "In this game, you can plant seeds, water and harvest your crops, and customize your parcel, which is generated dynamically at runtime. The farming robot uses a custom C++ action queue to manage its workflow and handles its inventory through IDs and data tables, allowing new seeds and plants to be added efficiently.",
       "button1": {
         "text_es": "Ver Video",
@@ -1514,14 +1520,15 @@
         "Unreal Engine 5",
         "C++",
         "Blueprints",
-        "Data Tables"
+        "Data Tables",
+        "UMG"
       ],
       "status": "prototype",
       "categories": [
         "videojuegos"
       ],
       "role": "Development of a farm simulation prototype using Unreal Engine 5, Blueprints, and C++.",
-      "technical": "Custom C++ action queue for the farming robot. Inventory based on IDs and data tables, and dynamic parcel generation.",
+      "technical": "Custom C++ action queue for the farming robot. Inventory based on IDs and data tables, and dynamic parcel generation. The interface uses UMG, Blueprints and C++ and shows water levels, inventory items and controls for plowing, watering, planting and harvesting.",
       "outcome": "Conceptual prototype featuring planting, watering, harvesting, and parcel customization."
     },
     {
@@ -1544,7 +1551,10 @@
         "WebSockets"
       ],
       "button1": {
-        "isVisible": false
+        "isVisible": true,
+        "text_es": "Ver en Google Play",
+        "text_en": "View on Google Play",
+        "link": "https://play.google.com/store/apps/details?id=com.arxbite.vizzely"
       },
       "button2": {
         "isVisible": false
@@ -1552,7 +1562,7 @@
       "warning": {
         "isVisible": false
       },
-      "description": "Social questions-and-answers platform with a mobile app and real-time interaction.",
+      "description": "I built a question-and-answer platform with Flutter, Node.js, MongoDB, and WebSockets for real-time interaction.",
       "detailedDescription": "Social platform for questions and answers. End-to-end development of the interface, mobile application, backend services, APIs, and real-time interaction features. Technologies: Flutter, Dart, Node.js, Express, MongoDB, and WebSockets.",
       "role": "End-to-end development of the interface, mobile app, backend, APIs, and real-time features.",
       "technical": "Flutter and Dart for the app. Node.js, Express, MongoDB, and WebSockets for services and real-time interaction.",
